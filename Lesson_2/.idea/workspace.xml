@@ -1,20 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="22f66d3b-a37c-4021-919b-0c52d47891e3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/CreateArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/DiagonalArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/FillArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/MultiplyArray.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/arrayCycle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/checkNumber.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/checkSumSign.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/compareNumbers.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/isLeapYear.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/isNegative.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/printColor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/printString.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/sumCheck.java" afterDir="false" />
+    <list default="true" id="e777c672-83bf-4c58-9d58-bd5a574e947d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/lesson2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/CreateArray.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/DiagonalArray.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/FillArray.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/MultiplyArray.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/arrayCycle.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/checkNumber.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/checkSumSign.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/compareNumbers.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/isLeapYear.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/isNegative.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/printColor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/printString.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/printThreeWords.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/untitled/sumCheck.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/CreateArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DiagonalArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/FillArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MultiplyArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/arrayCycle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/checkNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/checkSumSign.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/compareNumbers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/isLeapYear.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/isNegative.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/printColor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/printString.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/printThreeWords.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/sumCheck.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/untitled.iml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,118 +51,60 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2,
+  "associatedIndex": 4,
   "fromUser": false
 }]]></component>
-  <component name="ProjectId" id="3EloUjhruRdv4kfamINJ8qHlNFr" />
+  <component name="ProjectId" id="3EziJuAM9zWJATQXxRELrn9h2aP" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.CreateArray.executor": "Run",
-    "Application.DiagonalArray.executor": "Run",
-    "Application.FillArray.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.MultiplyArray.executor": "Run",
-    "Application.arrayCycle.executor": "Run",
-    "Application.checkNumber.executor": "Run",
-    "Application.checkSumSign.executor": "Run",
-    "Application.compareNumbers.executor": "Run",
-    "Application.isLeapYear.executor": "Run",
-    "Application.isNegative.executor": "Run",
-    "Application.numberCheck.executor": "Run",
-    "Application.printColor.executor": "Run",
-    "Application.printString.executor": "Run",
-    "Application.printThreeWords.executor": "Run",
-    "Application.sumCheck.executor": "Run",
+    "Application.Lesson2.executor": "Run",
+    "Application.lesson2.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "C:/Users/wauwt/OneDrive/Документы/GitHub/java-qa-automation-course/untitled/src/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0"
+    "git-widget-placeholder": "lesson__3",
+    "kotlin-language-version-configured": "true"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="" />
-    </key>
-  </component>
-  <component name="RunManager" selected="Application.CreateArray">
-    <configuration name="CreateArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="CreateArray" />
-      <module name="untitled" />
+  <component name="RunManager" selected="Application.lesson2">
+    <configuration name="Lesson2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Lesson2" />
+      <module name="Lesson_2" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DiagonalArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="DiagonalArray" />
-      <module name="untitled" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="FillArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="FillArray" />
-      <module name="untitled" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="MultiplyArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="MultiplyArray" />
-      <module name="untitled" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="arrayCycle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="arrayCycle" />
-      <module name="untitled" />
+    <configuration name="lesson2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lesson2" />
+      <module name="Lesson_2" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.CreateArray" />
-        <item itemvalue="Application.DiagonalArray" />
-        <item itemvalue="Application.MultiplyArray" />
-        <item itemvalue="Application.FillArray" />
-        <item itemvalue="Application.arrayCycle" />
+        <item itemvalue="Application.lesson2" />
+        <item itemvalue="Application.Lesson2" />
       </list>
     </recent_temporary>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="22f66d3b-a37c-4021-919b-0c52d47891e3" name="Changes" comment="" />
-      <created>1780762540663</created>
+      <changelist id="e777c672-83bf-4c58-9d58-bd5a574e947d" name="Changes" comment="" />
+      <created>1781187732295</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1780762540663</updated>
+      <updated>1781187732295</updated>
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
   </component>
 </project>
