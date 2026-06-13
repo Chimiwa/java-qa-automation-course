@@ -2,38 +2,17 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e777c672-83bf-4c58-9d58-bd5a574e947d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/lesson2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Bowl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Cat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Rectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Shape.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Lesson4/src/Triangle.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/CreateArray.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/DiagonalArray.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/FillArray.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/MultiplyArray.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/arrayCycle.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/checkNumber.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/checkSumSign.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/compareNumbers.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/isLeapYear.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/isNegative.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/printColor.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/printString.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/printThreeWords.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/untitled/sumCheck.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/CreateArray.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/DiagonalArray.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/FillArray.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MultiplyArray.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/arrayCycle.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/checkNumber.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/checkSumSign.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/compareNumbers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/isLeapYear.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/isNegative.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/printColor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/printString.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/printThreeWords.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/sumCheck.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/untitled.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lesson_3/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Lesson_3/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,28 +29,28 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3EziJuAM9zWJATQXxRELrn9h2aP" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Lesson2.executor": "Run",
-    "Application.lesson2.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "lesson__3",
-    "kotlin-language-version-configured": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Lesson2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.lesson2.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Lesson__2&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Application.lesson2">
     <configuration name="Lesson2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Lesson2" />
