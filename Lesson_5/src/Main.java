@@ -82,9 +82,5 @@
                 System.out.println("Поймано исключение ArrayIndexOutOfBoundsException");
                 System.out.println("Сообщение: " + e.getMessage());
             }
-
     }
-
-
-
 }
